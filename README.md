@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/nit-calicut-resume-template?ref=github)
 
-![NIT Calicut Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a257c1-f038-760d-87e3-265b09f7a8b6/1796793871587.webp)
+![NIT Calicut Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a257c1-f038-760d-87e3-265b09f7a8b6/1796793871587.webp)
 
 [Download the sample PDF](nit-calicut-resume-template.pdf)
 
